@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/icon.png" alt="Tipcode" width="96" height="96">
+</p>
+
 # @tipcode/cli
 
 Tipcode in your terminal: an open-source coding agent that costs cents.
