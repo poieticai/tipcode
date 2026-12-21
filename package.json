@@ -10,6 +10,14 @@
   ],
   "type": "module",
   "license": "MIT",
+  "homepage": "https://tipcode.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/poieticai/tipcode.git"
+  },
+  "bugs": {
+    "url": "https://github.com/poieticai/tipcode/issues"
+  },
   "bin": {
     "tipcode": "dist/bin.js",
     "tip": "dist/bin.js"
@@ -42,13 +50,5 @@
   "devDependencies": {
     "@types/node": "22.19.1",
     "typescript": "5.9.3"
-  },
-  "homepage": "https://tipcode.dev",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/poieticai/tipcode.git"
-  },
-  "bugs": {
-    "url": "https://github.com/poieticai/tipcode/issues"
   }
 }

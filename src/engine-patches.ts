@@ -59,7 +59,12 @@ const BRAND_PATCHES: Patch[] = [
   },
   {
     file: "/@earendil-works/pi-coding-agent/dist/cli/args.js",
-    edits: [{ find: "update [source|self|pi]   Update pi, extensions, or model catalogs", replace: "update [source|self]     Update Tipcode, extensions, or model catalogs" }],
+    edits: [
+      { find: "update [source|self|pi]   Update pi, extensions, or model catalogs", replace: "update [source|self]     Update Tipcode, extensions, or model catalogs" },
+      // Environment variables for features Tipcode removed (the engine's self-update and /share); they would only name the engine.
+      { find: "  PI_SELF_UPDATE_COMMAND           - Command pi update runs to update pi itself ({packageName}, {version}, {installSpec})\n", replace: "" },
+      { find: "  PI_SHARE_VIEWER_URL              - Base URL for /share command (default: https://pi.dev/session/)\n", replace: "" },
+    ],
   },
 ];
 

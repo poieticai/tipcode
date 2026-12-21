@@ -43,6 +43,8 @@ test("the engine's logo, onboarding text and its own services are gone from the 
   assert.ok(patched("modes/interactive/interactive-mode.js").includes("        if (false) {\n            const showDetails"));
   const commands = patched("core/slash-commands.js");
   for (const name of ["share", "bug", "changelog"]) assert.ok(!commands.includes(`name: "${name}"`), name);
+  const help = patched("cli/args.js");
+  assert.ok(!help.includes("pi.dev") && !help.includes("PI_SELF_UPDATE_COMMAND"), "the help text names no engine service");
   const prompt = patched("core/system-prompt.js");
   assert.ok(prompt.includes("running inside Tipcode"));
   assert.ok(!prompt.includes("promptSections.docs"));
