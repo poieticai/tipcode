@@ -1,0 +1,2 @@
+# Windows core.autocrlf breaks byte-for-byte comparisons.
+* text=auto eol=lf

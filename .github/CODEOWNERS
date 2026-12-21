@@ -1,0 +1,3 @@
+# CI and releases. The paths below are the repository's security boundary:
+# changes to them need a maintainer review.
+/.github/ @serkantaskopru
