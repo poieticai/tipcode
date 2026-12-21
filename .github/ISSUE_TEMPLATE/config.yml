@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📖 Documentation
+    url: https://tipcode.dev/docs
+    about: Setup, commands, configuration, permissions and troubleshooting.
+  - name: 💬 Support
+    url: https://tipcode.dev
+    about: Account, billing and how-to questions.
